@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=64", "setuptools-scm"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "retroicorix"
+version = "0.1.0"
+description = "BIDS-app wrapper for RETROICOR physiological noise modeling in fMRI data"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Neuroimaging Lab"},
+]
+
+dependencies = [
+    "pybids>=0.15.0",
+    "nibabel>=4.0.0",
+    "pandas>=1.5.0",
+    "numpy>=1.22.0",
+    "scipy>=1.9.0",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+retroicorix = "retroicorix.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
