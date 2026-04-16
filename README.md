@@ -1,6 +1,12 @@
+<div align="center">
+
 # retroicorix
 
-BIDS-app wrapper for RETROICOR physiological noise modeling in fMRI data.
+**BIDS-app wrapper for RETROICOR physiological noise modeling in fMRI data.**
+
+[Overview](#overview) | [Installation](#installation) | [Workflow](#workflow) | [CLI](#cli-reference) | [Data Requirements](#data-requirements) | [Output](#output-description) | [Troubleshooting](#troubleshooting) | [References](#references)
+
+</div>
 
 ## Overview
 
