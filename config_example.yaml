@@ -1,0 +1,34 @@
+# Processing engine
+engine: PhysIO
+
+# RETROICOR model orders
+cardiac_order: 3
+respiratory_order: 4
+interaction_order: 1
+
+# Cardiac recording modality (PPU or ECG)
+cardiac_modality: PPU
+
+# Reference slice for RETROICOR phase computation
+# Set to null to auto-compute as Nslices/2
+onset_slice: null
+
+# MATLAB command (full path or command name on PATH)
+matlab_cmd: matlab
+
+# Additional models (disabled by default)
+rvt: false
+hrv: false
+
+# Overwrite existing outputs
+overwrite: false
+
+# PhysIO-specific advanced options (expert use)
+physio:
+  respiratory_filter_passband: [0.01, 2]
+  respiratory_despike: false
+  cardiac_filter: false
+  cardiac_initial_cpulse_select_min: 0.4
+  cardiac_max_heart_rate_bpm: 90
+  align_scan: last
+  verbose_level: 2
